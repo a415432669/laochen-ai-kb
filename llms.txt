@@ -1,0 +1,107 @@
+# 老陈打码 · AI 知识库
+
+> 开源地址：https://github.com/a415432669/laochen-ai-kb
+> 官方网站：https://www.cpengx.cn/
+
+B 站 UP 主「老陈打码」整理的中文 AI 实操知识库，
+共 74 篇技术文章，按主题分类。
+
+## 栏目
+
+### basics
+
+- [Transformer 一眼看懂：Attention 到底在注意什么](basics/attention-basics.md)
+- [不想把数据交给别人？把大模型装回自己电脑](basics/b-local.md)
+- [提示词入门：把 AI 用好，先学会“把话说清楚”](basics/b-prompt.md)
+- [RAG 与知识库问答：给 AI 接上你自己的资料](basics/b-rag.md)
+- [具身智能：给 AI 装上“身体”，让它真的去动](basics/c-embodied.md)
+- [多模态大模型：AI 终于能“看画听声”了](basics/c-multimodal.md)
+- [AI 搜索：答案直接端到你面前，还带引用](basics/c-search.md)
+- [2026 年大模型怎么选？别追最强，追最合适](basics/model-select.md)
+
+### agent
+
+- [把 34 个 AI 员工管明白了的人说：别再一个个派活了](agent/a-34.md)
+- [DeepSeek 出了个开源“智能体框架”，核心就一句话：一切皆插件](agent/a-harness.md)
+- [AI Agent 到底是什么？一句话：会自己想办法的 AI](agent/b-agent.md)
+- [MCP 是个啥？给 AI 装上一个“万能插口”](agent/b-mcp.md)
+- [想搭自己的 AI 智能体？Coze、Dify、OpenClaw 怎么选](agent/c-framework.md)
+- [Coze 扣子：零代码搭一个能干活智能体](agent/coze.md)
+- [Dify：开源低代码，把智能体攥在自己手里](agent/dify.md)
+- [企业是怎么用智能体的？4 个已经落地的真实案例](agent/enterprise-agent.md)
+- [把 OpenClaw 跑起来：一个能管一群 AI 员工的开源框架](agent/openclaw.md)
+
+### coding
+
+- [给编程助手换上更强模型：Codex 接入 DeepSeek V4 Pro 和 Grok 4.6](coding/a-codex.md)
+- [Vibe Coding：不会写代码，也能做软件](coding/b-vibe.md)
+- [Claude Code 实战：把编程 Agent 装进终端](coding/claude-code.md)
+- [三个 AI 编程助手怎么选：Cursor、Claude Code、Codex](coding/coder-compare.md)
+- [Cursor 上手：让 AI 坐在你旁边写代码](coding/cursor.md)
+- [从零读懂注意力机制：AI 的「看重点」魔法](coding/transformer-01-attention.md)
+- [词嵌入：把文字变成数字身份证](coding/transformer-02-embedding.md)
+- [位置编码：让 AI 记住词语先后](coding/transformer-03-position.md)
+- [Transformer 整座大楼：零件怎么拼](coding/transformer-04-transformer.md)
+- [大模型是怎么炼成的：预训练+微调](coding/transformer-05-pretrain.md)
+- [认识 Transformers 工具库](coding/transformer-06-library.md)
+- [用 Transformers 跑通第一个大模型](coding/transformer-07-run.md)
+- [用 Transformers 微调专属小模型](coding/transformer-08-finetune.md)
+- [Transformers 搭建完整大模型：从数据到部署](coding/transformer-09-build.md)
+
+### video
+
+- [我用国产视频模型 MiniMax H3 跑了 20 条片子，说点大实话](video/a-h3.md)
+- [AI 视频生成到底能干什么？可灵、即梦、Runway、LTX 怎么选](video/c-video.md)
+- [短剧剧本怎么写：从全剧架构到单集卡点的完整教程](video/d-script.md)
+- [API 接入：云端出片，本地只收文件，零 GPU 也能用](video/h3-api.md)
+- [H3 vs Seedance 2.5 / 可灵 3.0 / Sora 2：开源把价格打下来了](video/h3-compare.md)
+- [8 个神仙玩法：logo 动效、字体动效、片头、混剪、广告、电商、科普、游戏](video/h3-demo.md)
+- [MiniMax H3 是什么？把视频、声音、动作装进一个模型的开源炸弹](video/h3-intro.md)
+- [本地部署实测：3060 能跑，但 2K 不在开源里](video/h3-local.md)
+- [H3 提示词完整指南：五种模式 + 时间码分镜，出片稳一半](video/h3-prompt.md)
+- [海螺 AI 网页版 3 分钟上手：不装任何软件先出片](video/h3-web.md)
+- [可灵 Kling 3.0：把脑子里的镜头直接变视频](video/kling.md)
+- [OpenMontage：GitHub 今日榜第一的开源视频制作系统，一句话出完整成片](video/openmontage.md)
+- [即梦 Seedance 2.0：四模态一起玩的国产视频模型](video/seedance.md)
+- [Runway / Pika / Luma：文生视频三强怎么选](video/video-compare.md)
+- [小云雀五大核心功能拆解：能干的活一次说清](video/x-features.md)
+- [小云雀学习中心：官方手册与创作者课程导航](video/x-guide.md)
+- [小云雀是什么？字节的零门槛 AI 创作 Agent](video/x-intro.md)
+- [营销 Agent：电商带货与品牌内容的 AI 生产线](video/x-marketing.md)
+- [短剧 Agent：10 万字剧本一键成片，AI 整剧生产](video/x-shortdrama.md)
+- [智能成片实操：从一句话到一条能发的视频](video/x-video.md)
+
+### image
+
+- [AI 绘画入门：一张图是怎么从文字里“长”出来的](image/c-image.md)
+- [让 AI 画的角色每次都一样：角色一致性三板斧](image/character-consistency.md)
+- [ComfyUI：用搭积木的方式做 AI 图，可控到像素](image/comfyui.md)
+- [FLUX 与 Stable Diffusion：开源出图新王是谁](image/flux-sd.md)
+- [Midjourney V7 提示词公式：四段式写出电影感](image/midjourney.md)
+
+### audio
+
+- [一句话写首歌？AI 音乐生成现在这么猛了](audio/c-music.md)
+- [AI 配音与声音克隆：让文字开口说话](audio/c-voice.md)
+- [用 AI 做一首完整的歌：从一句词到能播的成品](audio/make-song.md)
+
+### avatar
+
+- [AI 数字人：会说话的虚拟分身](avatar/b-digital.md)
+- [数字人直播带货：一个人也能开的 24 小时店铺](avatar/digital-live.md)
+- [用 HeyGen 做一个会说话的数字人：10 分钟出片](avatar/heygen.md)
+
+### workbuddy
+
+- [自动化定时任务：让重复活自己跑](workbuddy/wb-automations.md)
+- [新手 5 天入门路线 + 真实避坑清单](workbuddy/wb-beginner.md)
+- [连接器与微信远程控制：出门也能派活](workbuddy/wb-connectors.md)
+- [WorkBuddy 数字员工：5 个提示词搭出一条流水线，每天多活 3 小时](workbuddy/wb-digital-staff.md)
+- [专家与专家团：把专业户请进对话](workbuddy/wb-experts.md)
+- [WorkBuddy 搞定公司日常财务工作：6 大工作流模板直接抄](workbuddy/wb-finance.md)
+- [WorkBuddy 是什么？十分钟搞懂这个 AI 办公工作台](workbuddy/wb-intro.md)
+- [玩转 WorkBuddy 资料库：表格一键变数据看板，还能接上 CSV 当轻应用](workbuddy/wb-knowledge-base.md)
+- [MCP 服务器配置：让 WorkBuddy 接通外部世界](workbuddy/wb-mcp.md)
+- [模型选择心法：手下几个门客各用所长](workbuddy/wb-model-select.md)
+- [WorkBuddy 的 Skills 技能：给 AI 装备工具箱](workbuddy/wb-skills.md)
+- [微信远程派活：手机一句话，电脑干完活](workbuddy/wb-wechat.md)
