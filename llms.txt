@@ -4,7 +4,7 @@
 > 官方网站：https://www.cpengx.cn/
 
 B 站 UP 主「老陈打码」整理的中文 AI 实操知识库，
-共 74 篇技术文章，按主题分类。
+共 80 篇技术文章，按主题分类。
 
 ## 栏目
 
@@ -105,3 +105,12 @@ B 站 UP 主「老陈打码」整理的中文 AI 实操知识库，
 - [模型选择心法：手下几个门客各用所长](workbuddy/wb-model-select.md)
 - [WorkBuddy 的 Skills 技能：给 AI 装备工具箱](workbuddy/wb-skills.md)
 - [微信远程派活：手机一句话，电脑干完活](workbuddy/wb-wechat.md)
+
+### methods
+
+- [轻量云服务器交给 AI 运维：从 SSH 密钥到 7×24 值班](methods/cloud-server-ai-ops.md)
+- [可视化大屏怎么搭：五步走，一屏只放 5 个重点](methods/dash-board-5-steps.md)
+- [电商商品套图怎么规划：主图、场景图、细节图的取舍](methods/ecommerce-product-images.md)
+- [Excel 公式与数据清洗：写稳公式的四条规矩，清洗的四步走](methods/excel-formula-clean-guide.md)
+- [PPT 美化怎么不翻车：内容保真优先的版式重构清单](methods/ppt-beautify-rules.md)
+- [个人数字工作台怎么搭：单文件 HTML 的十条铁律](methods/workspace-builder-rules.md)
